@@ -33,3 +33,8 @@ https://github.com/terraref/reference-data/issues/176
 * Tests
 * Protocol
 * quality statement
+
+### Field methods
+
+* how to use / store in BETYdb
+* how to archive / assign doi, share etc
