@@ -2,6 +2,8 @@
 
 ### Environmental Logger
 
+https://github.com/terraref/reference-data/issues/179
+
 #### Geostreams
 
 * exclude wavelength from geostreams dataset
