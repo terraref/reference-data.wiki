@@ -1,5 +1,10 @@
 ## Data products
 
+### Environmental Logger
+
+* Remove variables beginning in `raw_` from the environmental logger netcdf files 
+* exclude wavelength from geostreams dataset
+
 ### Lemnatec Metadata
 
 https://github.com/terraref/reference-data/issues/176
