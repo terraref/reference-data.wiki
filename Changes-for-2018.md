@@ -29,10 +29,15 @@ https://github.com/terraref/reference-data/issues/176
 
 ### Submitting an extractor
 
-* Pull requests
-* Tests
-* Protocol
-* quality statement
+* write protocol that includes:
+  * Pull requests
+  * Tests
+  * Protocol
+  * quality statement
+
+### Revising existing extractors
+
+* need to make sure we have done code reviews, have tests, protocols, quality statements for extractors above
 
 ### Field methods
 
