@@ -2,8 +2,18 @@
 
 ### Environmental Logger
 
-* Remove variables beginning in `raw_` from the environmental logger netcdf files 
+#### Geostreams
+
 * exclude wavelength from geostreams dataset
+
+#### netcdf
+
+* we may not need to keep variables in both geostreams and netcdf. netcdf can be used specifically for solar informtion 
+* redundant variables: `raw_` and `sensor_` values (e.g. of par, co2, etc) are redundant with variables that have names like 'Atmospheric_CO2_concentration'. 
+  * Remove variables beginning in `raw_` from the environmental logger netcdf files 
+  * variables beginning in `sensor_` have no data 
+  * use consistent standard names
+
 
 ### Lemnatec Metadata
 
