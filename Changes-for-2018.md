@@ -1,5 +1,12 @@
 ## Data products
 
+
+### RGB stereotop
+
+#### clip plot fragments and combine
+
+https://github.com/terraref/computing-pipeline/issues/356
+
 ### Environmental Logger
 
 https://github.com/terraref/reference-data/issues/179
