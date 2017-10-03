@@ -27,11 +27,12 @@ to subset out just the spectral radiometer and other values needed for the hyper
 
 
 ```sh
-ncks -v time -v flx_dwn -v flx_sns -v flx_spc_dwn -v wvl_lgr -v wvl_dlt
-Level_1/EnvironmentLogger/2017-08-12/EnvironmentLogger_lv1_2017-08-12_uamac.nc  #outfile.nc?
+ncks -v time -v flx_dwn -v flx_sns -v flx_spc_dwn -v wvl_lgr -v wvl_dlt \
+          Level_1/EnvironmentLogger/2017-08-12/EnvironmentLogger_lv1_2017-08-12_uamac.nc  #outfile.nc?
 ```
 
-??
+?? what variables are needed for hyperspectral workflow?
+
 
 ### Lemnatec Metadata
 
