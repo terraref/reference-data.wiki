@@ -69,3 +69,8 @@ https://github.com/terraref/reference-data/issues/176
 
 * how to use / store in BETYdb
 * how to archive / assign doi, share etc
+
+### Gantry 
+
+* data reviews / qa/qc
+* process to handle scan programs https://github.com/terraref/computing-pipeline/issues/362
