@@ -1,5 +1,14 @@
 ## Data products
 
+### PSII
+
+need equations to compute traits
+
+### Texture
+
+### Multispectral NDVI/PRI
+
+aggregate points and compute plot level means
 
 ### RGB stereotop
 
