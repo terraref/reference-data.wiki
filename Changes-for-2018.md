@@ -6,6 +6,9 @@ need equations to compute traits
 
 ### Texture
 
+* region of interest
+* needs to work on raw images + scale to plot (like other image analyses)
+
 ### Multispectral NDVI/PRI
 
 aggregate points and compute plot level means
@@ -23,6 +26,13 @@ https://github.com/terraref/reference-data/issues/179
 #### Geostreams
 
 * exclude wavelength from geostreams dataset
+* improve irrigation (perhaps per-plot)
+
+#### Laser Scanner
+
+* georeferenced or referenced to gantry xyz ply product
+* **leaf angle** high priority
+* height distribution: add skewness and kurtosis
 
 #### netcdf
 
