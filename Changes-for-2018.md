@@ -19,6 +19,10 @@ aggregate points and compute plot level means
 
 https://github.com/terraref/computing-pipeline/issues/356
 
+#### changes in position w/ temperature
+
+need to add T correction defined here: https://github.com/terraref/reference-data/issues/161
+
 ### Environmental Logger
 
 https://github.com/terraref/reference-data/issues/179
