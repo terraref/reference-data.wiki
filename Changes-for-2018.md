@@ -80,14 +80,14 @@ https://github.com/terraref/reference-data/issues/176
 * need to make sure we have done code reviews, have tests, protocols, quality statements for extractors above
 * (Proposed) Format for READMEs
 
-**Extractor name:**
-**Date:** date documentation was created
-**Author:** documentation and extractor author(s)
-**Extractor Description:** One or two sentence english description of the extractor purpose
-**Inputs and Outputs:** Specific definition of the input and output of the extractor
-**Algorithm description:** Long form description of the algorithm
-**Parameters:** If there are parameters that may need changing for future
-**Failure Conditions:** Known situations where the extractor might fail.
+* **Extractor name:**
+* **Date:** date documentation was created
+* **Author:** documentation and extractor author(s)
+* **Extractor Description:** One or two sentence english description of the extractor purpose
+* **Inputs and Outputs:** Specific definition of the input and output of the extractor
+* **Algorithm description:** Long form description of the algorithm
+* **Parameters:** If there are parameters that may need changing for future
+* **Failure Conditions:** Known situations where the extractor might fail.
 
 ### Field methods
 
