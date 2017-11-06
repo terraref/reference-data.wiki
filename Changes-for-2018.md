@@ -98,3 +98,9 @@ https://github.com/terraref/reference-data/issues/176
 
 * data reviews / qa/qc
 * process to handle scan programs https://github.com/terraref/computing-pipeline/issues/362
+
+## Architecture
+
+### Latency issue
+
+computing on nebula w/ data on roger is slow https://github.com/terraref/computing-pipeline/issues/368
