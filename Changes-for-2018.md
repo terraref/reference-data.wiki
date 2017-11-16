@@ -69,6 +69,10 @@ https://github.com/terraref/reference-data/issues/176
 
 ## Protocols
 
+### Testing
+
+Wei Qin to develop protocol / testing framework with feedback from Zongyang, Rob Kooper, Craig, others 
+
 ### Submitting an extractor
 
 * write protocol for submitting an extractor that includes:
