@@ -6,6 +6,8 @@ see notes on status of data product reviews https://docs.google.com/document/d/1
 
 need equations to compute traits
 
+https://github.com/terraref/computing-pipeline/issues/216
+
 ### Texture
 
 * region of interest
