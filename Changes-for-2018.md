@@ -1,5 +1,7 @@
 ## Data products
 
+see notes on status of data product reviews https://docs.google.com/document/d/1LqIVYYlU47Q0H1R_F0hhAm3xlydRzlHpH8QjlfP-K24/edit
+
 ### PSII
 
 need equations to compute traits
@@ -98,6 +100,10 @@ https://github.com/terraref/reference-data/issues/176
 
 * data reviews / qa/qc
 * process to handle scan programs https://github.com/terraref/computing-pipeline/issues/362
+
+### Uncertainty quantification:
+
+implement methods following https://docs.google.com/document/d/1hWqkowvopYqGkeckSWg-_JzN3-DIS36rCBCFI09Sqyk/edit also search for related issues
 
 ## Architecture
 
