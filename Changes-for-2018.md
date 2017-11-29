@@ -1,6 +1,8 @@
 ## Data products
 
+
 see notes on status of data product reviews https://docs.google.com/document/d/1LqIVYYlU47Q0H1R_F0hhAm3xlydRzlHpH8QjlfP-K24/edit
+s/356
 
 ### PSII
 
@@ -69,7 +71,19 @@ https://github.com/terraref/reference-data/issues/176
   * provide dictionary for metadata fields
 * add url link to managements from experiment_metadata field (??) similar to `select * from managements where treatment_id in (select id from treatments join traits join sites join experiments where experiments.name = ....)`
 
+
+### RGB Masks
+
+Might be v. simple - should export plot-level black/white masks from the canopy cover extractor.
+
+https://github.com/terraref/computing-pipeline/issues/376
+
 ## Protocols
+
+
+### Clipping and analyzing pre-stitched level 1 products, aggregating to plot
+
+https://github.com/terraref/computing-pipeline/issue
 
 ### Testing
 
