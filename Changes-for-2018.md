@@ -78,12 +78,14 @@ Might be v. simple - should export plot-level black/white masks from the canopy 
 
 https://github.com/terraref/computing-pipeline/issues/376
 
+### Clipping and analyzing pre-stitched level 1 products, aggregating to plot
+
+https://github.com/terraref/computing-pipeline/issues/356
+
+
 ## Protocols
 
 
-### Clipping and analyzing pre-stitched level 1 products, aggregating to plot
-
-https://github.com/terraref/computing-pipeline/issue
 
 ### Testing
 
