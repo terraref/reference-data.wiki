@@ -82,10 +82,21 @@ https://github.com/terraref/computing-pipeline/issues/376
 
 https://github.com/terraref/computing-pipeline/issues/356
 
+## User Interfaces 
+
+### Clowder
+
+* all sensor metadata should be publicly acessible (this was a bug?)
+* per-user, read-only API keys
+* enable search interface
+
+### QA/QC
+
+### Search
+
+cross-platform search
 
 ## Protocols
-
-
 
 ### Testing
 
