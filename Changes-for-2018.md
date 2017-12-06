@@ -143,3 +143,7 @@ implement methods following https://docs.google.com/document/d/1hWqkowvopYqGkeck
 ### Latency issue
 
 computing on nebula w/ data on roger is slow https://github.com/terraref/computing-pipeline/issues/368
+
+### Extractor Changes
+
+* mount specific directories rw on an as needed basis 
