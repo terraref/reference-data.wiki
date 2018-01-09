@@ -4,7 +4,8 @@
 see notes on status of data product reviews https://docs.google.com/document/d/1LqIVYYlU47Q0H1R_F0hhAm3xlydRzlHpH8QjlfP-K24/edit
 s/356
 
-### Need to purge deprecated datasets
+* Need to purge deprecated datasets
+* Migrate Globus from ROGER to Nebula
 
 ### PSII
 
